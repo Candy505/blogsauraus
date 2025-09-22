@@ -1,0 +1,67 @@
+/**
+ * CSS files with the .module.css suffix will be treated as CSS modules
+ * and scoped locally.
+ */
+
+.heroBanner {
+  padding: 4rem 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+@media screen and (max-width: 996px) {
+  .heroBanner {
+    padding: 2rem;
+  }
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+/* index.module.css */
+.homeBackground {
+  background-image: url('back4.jpg'); /* put your image in static/img/ */
+background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  align-items: flex-start; /* push to top */
+  justify-content: flex-start; /* push to left */
+  padding: 40px;
+}
+
+.textBox {
+   position: absolute;
+  bottom: 20px;   /* distance from bottom */
+  left: 20px;     /* distance from left */
+  background: #1c1e1f;; /* dark semi-transparent background */
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 400px;
+  color: aliceblue;
+}
+
+.dropdown {
+  margin: 1rem 0;
+  
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+}
+
+.dropdown summary {
+  font-weight: bold;
+  font-size: 1rem; 
+}
+
+
+.dropdown p {
+  margin: 0.5rem 0 0;
+
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
